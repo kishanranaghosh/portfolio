@@ -213,6 +213,21 @@ export const portfolioData = {
     },
   ],
 
+  clientProjects: [
+    {
+      id: "mirror",
+      name: "mirror",
+      category: "FINANCE / WEB PRODUCT",
+      domain: "getmirror.in",
+      description: "A journal for your finances.",
+      url: "https://www.getmirror.in/",
+      label: "CLIENT PROJECT",
+    },
+  ],
+
+  // Add posts with id, title, excerpt, date, readTime, tags, and an optional url.
+  blogPosts: [],
+
   education: [
     {
       id: 1,

@@ -25,8 +25,11 @@ export const useSmoothScroll = () => {
 
   useEffect(() => {
     const isMobile = window.innerWidth < 768;
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
 
-    if (isMobile) {
+    if (isMobile || prefersReducedMotion) {
       // Native browser scrolling on mobile
       document.documentElement.style.scrollBehavior = "auto";
       return;
