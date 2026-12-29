@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+
 import emailjs from "@emailjs/browser";
 import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail, MapPin, Phone, Send } from "lucide-react";
 import { SiLeetcode } from "react-icons/si";
@@ -79,6 +80,10 @@ export default function EditorialPortfolio() {
   const skillGroup = skills.find((group) => group.category === activeSkill) || skills[0];
 
   useEffect(() => {
+    ScrollTrigger.refresh();
+  }, [activeProject]);
+
+  useEffect(() => {
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const context = gsap.context(() => {
       const sections = gsap.utils.toArray(".exhibition-scene");
@@ -98,14 +103,6 @@ export default function EditorialPortfolio() {
     return () => { window.removeEventListener("resize", handleResize); context.revert(); };
   }, []);
 
-  useEffect(() => {
-    const section = document.getElementById(activeScene);
-    if (section) {
-      const sceneIndex = scenes.findIndex((scene) => scene.id === activeScene);
-      setScrollProgress(Math.min(1, Math.max(0, (window.scrollY - section.offsetTop + window.innerHeight * .45) / (section.offsetHeight + window.innerHeight * .1))));
-      if (sceneIndex === scenes.length - 1 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 5) setScrollProgress(1);
-    }
-  }, [activeScene]);
 
   const navigateTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
