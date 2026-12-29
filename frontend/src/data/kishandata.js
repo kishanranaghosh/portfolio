@@ -11,7 +11,7 @@ export const portfolioData = {
     linkedin: "https://www.linkedin.com/in/kishan-rana-ghosh-8b95832b9",
     portfolio: "https://kishanranaghosh.tech",
     leetcode: "https://leetcode.com/u/KishanRanaGhosh2005",
-    resume: "../",
+    resume: "/kishanranaghoshCV.pdf",
   },
 
   skills: [
