@@ -1,3 +1,6 @@
+import { urlArticleMarkdown } from "./urlArticle";
+import articleSeo from "./articleSeo.json";
+
 export const portfolioData = {
   personal: {
     name: "Kishan Rana Ghosh",
@@ -225,8 +228,13 @@ export const portfolioData = {
     },
   ],
 
-  // Add posts with id, title, excerpt, date, readTime, tags, and an optional url.
-  blogPosts: [],
+  blogPosts: [
+    {
+      ...articleSeo,
+      url: articleSeo.path,
+      content: urlArticleMarkdown,
+    },
+  ],
 
   education: [
     {

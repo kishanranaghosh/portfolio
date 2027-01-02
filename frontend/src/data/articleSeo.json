@@ -1,0 +1,33 @@
+{
+  "id": "5208103eb33e",
+  "slug": "what-actually-happens-when-you-type-a-url-in-your-browser",
+  "path": "/blog/what-actually-happens-when-you-type-a-url-in-your-browser",
+  "title": "What Actually Happens When You Type a URL in Your Browser?",
+  "seoTitle": "What Happens When You Type a URL in a Browser? DNS, TCP & TLS",
+  "excerpt": "Follow what happens when you type a URL in your browser: DNS lookup, TCP and TLS handshakes, HTTP requests, server responses, and page rendering.",
+  "author": "KISHAN RANA GHOSH",
+  "date": "January 2, 2027",
+  "datePublished": "2027-01-02T14:23:45Z",
+  "readTime": "6 min read",
+  "category": "Web Fundamentals",
+  "tags": ["Networking", "Web", "Browsers"],
+  "keywords": [
+    "what happens when you type a URL in a browser",
+    "what happens when you enter a URL",
+    "DNS lookup",
+    "TCP three-way handshake",
+    "TLS handshake",
+    "HTTP request",
+    "browser rendering process",
+    "URL to webpage"
+  ],
+  "coverImage": "/blog/url-journey-overview.png",
+  "images": [
+    "/blog/url-journey-overview.png",
+    "/blog/tcp-three-way-handshake.png",
+    "/blog/tls-handshake.png",
+    "/blog/browser-rendering.png"
+  ],
+  "mediumUrl": "https://kishanranaghosh.medium.com/what-actually-happens-when-you-type-a-url-in-your-browser-5208103eb33e?postPublishedType=initial",
+  "siteUrl": "https://kishanranaghosh.tech"
+}
